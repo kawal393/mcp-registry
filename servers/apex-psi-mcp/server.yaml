@@ -1,0 +1,17 @@
+name: apex-psi-mcp
+type: remote
+meta:
+  category: security
+  tags:
+    - security
+    - verification
+    - audit-trail
+    - ai-agents
+    - remote
+about:
+  title: APEX PSI
+  description: Seal agent actions and records into Bitcoin-anchored receipts (Proof of Stateful Integrity) and verify them free forever
+  icon: https://www.google.com/s2/favicons?domain=ai-governance-standard.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://qhtntebpcribjiwrdtdd.supabase.co/functions/v1/mcp
